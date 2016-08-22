@@ -1,5 +1,16 @@
+Project To Do List. No particular order.
+
 - [ ] Rewrite About
+- [x] Redesign Menu
+- [x] Redesign blog feed
+- [x] Redesign blog post
 - [ ] Fix Contact
+- [x] New Landing Page
+- [x] jQuery
+- [ ] TypeScript
+- [ ] Rewrite jQuery to use TypeScript
+- [x] Font Awesome Icons
+- [x] Feature Image for posts
 - [ ] Redesign Portfolio
 - [ ] Repair the broken mobile design
 - [ ] Change the profile picture
