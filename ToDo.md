@@ -19,3 +19,4 @@ Project To Do List. No particular order.
 - [ ] Show other recent posts after post content and before comments
 - [ ] Pagination on blog page
 - [ ] Clear blog of redundant posts
+- [ ] Material design everything
