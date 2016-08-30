@@ -8,11 +8,11 @@ Project To Do List. No particular order.
 - [x] New Landing Page
 - [x] jQuery
 - [ ] TypeScript
-- [ ] Rewrite jQuery to use TypeScript
+- [ ] Get rid of jQuery
 - [x] Font Awesome Icons
 - [x] Feature Image for posts
 - [ ] Redesign Portfolio
-- [ ] Repair the broken mobile design
+- [x] Repair the broken mobile design
 - [ ] Change the profile picture
 - [ ] Add playground for small apps and games to show off
 - [ ] Add categories to posts
